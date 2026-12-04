@@ -1,185 +1,115 @@
-<!-- ============================================================
-  PROFILE README - KELOMPOK 5 (FULL DARK / DEEP SPACE)
-  Cara pakai:
-  1. Buat repository publik dengan nama SAMA PERSIS dengan username/organisasi GitHub kalian
-  2. Simpan file ini sebagai README.md di repo tersebut
-  3. Ganti semua teks [ ... ], USERNAME, dan tulisan bergaris bawah (Universitas_Samudra, dll)
-  Catatan: cukup satu file ini saja.
-============================================================= -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,45:0a0a1f,100:1e0b45&height=260&section=header&text=KELOMPOK%205&fontSize=64&fontColor=e8e6ff&stroke=7b5cff&strokeWidth=2&fontAlignY=40&desc=DEEP%20SPACE%20SQUAD%20%E2%80%94%20Menjelajah%20Galaksi%20Lewat%20Kode&descSize=18&descAlignY=64&animation=twinkling" width="100%" alt="Kelompok 5"/>
+<img src="assets/chronolab-banner.gif" width="100%" alt="ChronoLab animated banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Bangers&size=28&duration=2800&pause=800&color=8FA8FF&background=05050FFF&center=true&vCenter=true&width=760&height=70&lines=Selamat+datang+di+Galaksi+Kelompok+5;Kami+ngoding+sampai+ke+bintang;Bug+dari+lubang+hitam%3F+Kami+sedot+balik!;Ide+gila+%E2%9E%A1+Meluncur+ke+orbit" alt="Typing"/>
+# CHRONOLAB
+### Kelompok [Nomor Kelompok] · Rekayasa Perangkat Lunak
 
-<br/>
+**Membangun pengalaman waktu yang lebih teratur melalui teknologi.**
 
-![Kru](https://img.shields.io/badge/MK-RPL-1e0b45?style=for-the-badge&labelColor=05050f)
-![Energi](https://img.shields.io/badge/Dosen-Cut_Alna_Fadhilla-0a1a3a?style=for-the-badge&labelColor=05050f)
-![Misi](https://img.shields.io/badge/KLMPK-05-2a0a3a?style=for-the-badge&labelColor=05050f)
-![Gravitasi](https://img.shields.io/badge/Member-04-1a1a2e?style=for-the-badge&labelColor=05050f)
+[![Project](https://img.shields.io/badge/PROJECT-TOKO%20JAM-168aad?style=for-the-badge)](#tentang-proyek)
+[![Course](https://img.shields.io/badge/MATA%20KULIAH-RPL-264653?style=for-the-badge)](#identitas-tim)
+[![Status](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-2a9d8f?style=for-the-badge)](#)
 
 </div>
 
-<br/>
+---
 
-<div align="center">
+## ◈ 01 / Tentang Kami
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:0a0a1f,100:1e0b45&height=60&section=header&text=TRANSMISI%20DARI%20KELOMPOK%205&fontSize=24&fontColor=8fa8ff&fontAlignY=55&animation=twinkling" width="100%" alt="Transmisi"/>
+Kami adalah tim pengembang yang berkolaborasi dalam mata kuliah **Rekayasa Perangkat Lunak**. Melalui proyek **Toko Jam**, kami merancang pengalaman katalog dan pembelian jam yang informatif, mudah digunakan, dan tertata.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1500&color=4CC9F0&background=05050FFF&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=190&lines=%24+Kelompok+5+.....+OHHHHHHH+IYAAAAA+BANGGGGGG." alt="Pesan transmisi"/>
+<img src="assets/time-mark.gif" width="110" align="right" alt="Animated clock mark" />
 
-<br/>
+> **Our principle:** Good design respects every second.
 
-![Planet Asal](https://img.shields.io/badge/KOLA-BORASI-1e0b45?style=for-the-badge&labelColor=05050f)
-![Misi Utama](https://img.shields.io/badge/KREATI-VITAS-0a1a3a?style=for-the-badge&labelColor=05050f)
-![Tujuan](https://img.shields.io/badge/KONSIS-TENSI-2a0a3a?style=for-the-badge&labelColor=05050f)
+## ◈ 02 / Identitas Tim
 
-</div>
+| Identitas | Keterangan |
+|:--|:--|
+| Nama Kelompok | [Nama Kelompok] |
+| Nama Proyek | Toko Jam |
+| Mata Kuliah | Rekayasa Perangkat Lunak |
+| Dosen Pengampu | [Nama Dosen] |
+| Institusi | [Nama Kampus] |
 
-<br/>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:0a0a1f,100:1e0b45&height=60&section=header&text=MEMBER%20KELOMPOK%205&fontSize=18&fontColor=8fa8ff&fontAlignY=55&animation=twinkling" width="100%" alt="Kru"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1000&color=4CC9F0&background=05050FFF&center=true&vCenter=true&width=760&height=44&lines=%5B+tes,+cek+ombak...+4+member+terdeteksi+%5D" alt="Scan kru"/>
+## ◈ 03 / The Crew
 
 <table>
   <tr>
     <td align="center" width="25%">
-      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e0b45,100:4a2bb5&height=46&section=header&text=KOMANDAN&fontSize=18&fontColor=ffffff&fontAlignY=58&animation=twinkling" width="100%" alt="KOMANDAN"/><br/>
-      <a href="https://github.com/USERNSME1"><img src="https://api.dicebear.com/9.x/bottts/svg?seed=Komandan-Bintang&backgroundColor=05050f,0a0a1f,1e0b45&radius=50&scale=90" width="130" alt="Karakter Komandan_Bintang"/></a><br/>
-      <img src="https://img.shields.io/badge/Nama_Anggota_1-Muhammad_Yuda_B_A-1e0b45?style=flat-square&labelColor=05050f" alt="Nama"/><br/>
-      <img src="https://img.shields.io/badge/NIM-240504141-0a1a3a?style=flat-square&labelColor=05050f" alt="Jurus"/><br/>
-      <img src="https://img.shields.io/badge/INFORMATIKA-24-2a0a3a?style=flat-square&labelColor=05050f" alt="Mood"/><br/>
-      <img src="https://img.shields.io/badge/HOBI-Tidur_&_Nonton_Emyu-0b3d2e?style=flat-square&labelColor=05050f" alt="Level"/><br/>
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=12&duration=2600&pause=1200&color=8FA8FF&background=05050FFF&center=true&vCenter=true&multiline=true&repeat=true&width=200&height=54&lines=Peluncuran+dalam;3...+2...+1..." alt="Kata-kata"/><br/>
-      <a href="https://github.com/yudafansemyunumerouno"><img src="https://img.shields.io/badge/GitHub-https://github.com/yudafansemyunumerouno-0a0a1f?style=flat-square&logo=github&logoColor=white&labelColor=05050f" alt="GitHub"/></a>
+      <img src="https://github.com/USERNAME1.png?size=120" width="92" alt="Avatar anggota 1"/><br/>
+      <b>Nama Anggota 1</b><br/>
+      <sub>Project Lead</sub><br/>
+      <a href="https://github.com/USERNAME1">@USERNAME1</a>
     </td>
     <td align="center" width="25%">
-      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a1a3a,100:1f5fbf&height=46&section=header&text=PENJAGA&fontSize=18&fontColor=ffffff&fontAlignY=58&animation=twinkling" width="100%" alt="PENJAGA"/><br/>
-      <a href="https://github.com/USERNAME2"><img src="https://api.dicebear.com/9.x/bottts/svg?seed=Penjaga-Saturnus&backgroundColor=05050f,0a0a1f,1e0b45&radius=50&scale=90" width="130" alt="Karakter Penjaga_Saturnus"/></a><br/>
-      <img src="https://img.shields.io/badge/Nama_Anggota_2-M_Farhan_Al_Faiz-1e0b45?style=flat-square&labelColor=05050f" alt="Nama"/><br/>
-      <img src="https://img.shields.io/badge/NIM-240504135-0a1a3a?style=flat-square&labelColor=05050f" alt="Jurus"/><br/>
-      <img src="https://img.shields.io/badge/INFORMATIKA-24-2a0a3a?style=flat-square&labelColor=05050f" alt="Mood"/><br/>
-      <img src="https://img.shields.io/badge/HOBI-APA_AJA_LAH-0b3d2e?style=flat-square&labelColor=05050f" alt="Level"/><br/>
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=12&duration=2600&pause=1200&color=8FA8FF&background=05050FFF&center=true&vCenter=true&multiline=true&repeat=true&width=200&height=54&lines=Semua+tampil;cantik+di+layar!" alt="Kata-kata"/><br/>
-      <a href="https://github.com/USERNAME2"><img src="https://img.shields.io/badge/GitHub-USERNAME2-0a0a1f?style=flat-square&logo=github&logoColor=white&labelColor=05050f" alt="GitHub"/></a>
+      <img src="https://github.com/USERNAME2.png?size=120" width="92" alt="Avatar anggota 2"/><br/>
+      <b>Nama Anggota 2</b><br/>
+      <sub>UI / Frontend</sub><br/>
+      <a href="https://github.com/USERNAME2">@USERNAME2</a>
     </td>
     <td align="center" width="25%">
-      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2a0a3a,100:8a2be2&height=46&section=header&text=PEMBURU&fontSize=18&fontColor=ffffff&fontAlignY=58&animation=twinkling" width="100%" alt="PEMBURU"/><br/>
-      <a href="https://github.com/USERNAME3"><img src="https://api.dicebear.com/9.x/bottts/svg?seed=Pemburu-Komet&backgroundColor=05050f,0a0a1f,1e0b45&radius=50&scale=90" width="130" alt="Karakter Pemburu_Komet"/></a><br/>
-      <img src="https://img.shields.io/badge/Nama_Anggota_3-Muhammad_Rilky-1e0b45?style=flat-square&labelColor=05050f" alt="Nama"/><br/>
-      <img src="https://img.shields.io/badge/Nim-240504147-0a1a3a?style=flat-square&labelColor=05050f" alt="Jurus"/><br/>
-      <img src="https://img.shields.io/badge/INFORMATIKA-24-2a0a3a?style=flat-square&labelColor=05050f" alt="Mood"/><br/>
-      <img src="https://img.shields.io/badge/HOBI-PUSH_RANK_IMO-0b3d2e?style=flat-square&labelColor=05050f" alt="Level"/><br/>
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=12&duration=2600&pause=1200&color=8FA8FF&background=05050FFF&center=true&vCenter=true&multiline=true&repeat=true&width=200&height=54&lines=YTH.Kesuksesan+ditunggu+kehadirannya!" alt="Kata-kata"/><br/>
-      <a href="https://github.com/USERNAME3"><img src="https://img.shields.io/badge/GitHub-USERNAME3-0a0a1f?style=flat-square&logo=github&logoColor=white&labelColor=05050f" alt="GitHub"/></a>
+      <img src="https://github.com/USERNAME3.png?size=120" width="92" alt="Avatar anggota 3"/><br/>
+      <b>Nama Anggota 3</b><br/>
+      <sub>Backend / Logic</sub><br/>
+      <a href="https://github.com/USERNAME3">@USERNAME3</a>
     </td>
     <td align="center" width="25%">
-      <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a2a3a,100:0fa3b1&height=46&section=header&text=PELUKIS&fontSize=18&fontColor=ffffff&fontAlignY=58&animation=twinkling" width="100%" alt="PELUKIS"/><br/>
-      <a href="https://github.com/USERNAME4"><img src="https://api.dicebear.com/9.x/bottts/svg?seed=Pelukis-Nebula&backgroundColor=05050f,0a0a1f,1e0b45&radius=50&scale=90" width="130" alt="Karakter Pelukis_Nebula"/></a><br/>
-      <img src="https://img.shields.io/badge/Nama_Anggota_4-Rafi_Nauval_Abiyu-1e0b45?style=flat-square&labelColor=05050f" alt="Nama"/><br/>
-      <img src="https://img.shields.io/badge/Nim-250504024-0a1a3a?style=flat-square&labelColor=05050f" alt="Jurus"/><br/>
-      <img src="https://img.shields.io/badge/INFORMATIKA-25-2a0a3a?style=flat-square&labelColor=05050f" alt="Mood"/><br/>
-      <img src="https://img.shields.io/badge/HOBI-Cari_Hobi-0b3d2e?style=flat-square&labelColor=05050f" alt="Level"/><br/>
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=12&duration=2600&pause=1200&color=8FA8FF&background=05050FFF&center=true&vCenter=true&multiline=true&repeat=true&width=200&height=54&lines=Pelan+Tapi+Pasti;Pasti+Stress!" alt="Kata-kata"/><br/>
-      <a href="https://github.com/USERNAME4"><img src="https://img.shields.io/badge/GitHub-USERNAME4-0a0a1f?style=flat-square&logo=github&logoColor=white&labelColor=05050f" alt="GitHub"/></a>
+      <img src="https://github.com/USERNAME4.png?size=120" width="92" alt="Avatar anggota 4"/><br/>
+      <b>Nama Anggota 4</b><br/>
+      <sub>Documentation / QA</sub><br/>
+      <a href="https://github.com/USERNAME4">@USERNAME4</a>
     </td>
   </tr>
 </table>
 
-<sub>Ingin ganti wajah kartunnya? Ubah kata setelah <code>seed=</code> di link gambar karakter (misal pakai nama sendiri), dan karakternya akan berubah otomatis.</sub>
+> Ganti nama, peran, dan `USERNAME` dengan data anggota sebenarnya. Avatar akan mengikuti foto profil GitHub masing-masing.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=1400&color=C9C6F0&background=05050FFF&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=150&lines=Komandan%3A+Peluncuran+dalam+3...+2...+1...;Penjaga+Saturnus%3A+Tombol+submit+hilang+ditelan+lubang+hitam!;Pemburu+Komet%3A+Server+meledak+seperti+supernova.;Pelukis+Nebula%3A+Tenang%2C+backup+ada+di+ujung+galaksi." alt="Dialog kru"/>
+## ◈ 04 / Project Brief
 
-</div>
+### Toko Jam
 
-<br/>
+Toko Jam merupakan proyek aplikasi web yang berfokus pada penyajian informasi produk jam. Pengguna dapat menjelajahi katalog, melihat detail produk, dan memperoleh informasi yang dibutuhkan sebelum melakukan pembelian.
 
-<div align="center">
+## ◈ 05 / Core Features
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:0a0a1f,100:1e0b45&height=60&section=header&text=PERALATAN%20ANTARIKSA&fontSize=24&fontColor=8fa8ff&fontAlignY=55&animation=twinkling" width="100%" alt="Peralatan"/>
+| Modul | Deskripsi |
+|:--|:--|
+| Product Catalog | Menampilkan daftar jam yang tersedia |
+| Product Detail | Menyajikan informasi dan detail setiap produk |
+| Search & Filter | Membantu pengguna menemukan jam |
+| Shopping Flow | Alur keranjang dan pemesanan *(sesuaikan dengan implementasi)* |
+| Admin Management | Pengelolaan produk *(jika diterapkan)* |
 
-![HTML5](https://img.shields.io/badge/HTML5-0a0a1f?style=for-the-badge&logo=html5&logoColor=e34f26&labelColor=05050f)
-![CSS3](https://img.shields.io/badge/CSS3-0a0a1f?style=for-the-badge&logo=css3&logoColor=4cc9f0&labelColor=05050f)
-![JavaScript](https://img.shields.io/badge/JavaScript-0a0a1f?style=for-the-badge&logo=javascript&logoColor=ffe66d&labelColor=05050f)
-![React](https://img.shields.io/badge/React-0a0a1f?style=for-the-badge&logo=react&logoColor=61dafb&labelColor=05050f)
-![Node.js](https://img.shields.io/badge/Node.js-0a0a1f?style=for-the-badge&logo=nodedotjs&logoColor=6cc24a&labelColor=05050f)
-![Python](https://img.shields.io/badge/Python-0a0a1f?style=for-the-badge&logo=python&logoColor=4b8bbe&labelColor=05050f)
-![MySQL](https://img.shields.io/badge/MySQL-0a0a1f?style=for-the-badge&logo=mysql&logoColor=4479a1&labelColor=05050f)
-![Figma](https://img.shields.io/badge/Figma-0a0a1f?style=for-the-badge&logo=figma&logoColor=f24e1e&labelColor=05050f)
-![Git](https://img.shields.io/badge/Git-0a0a1f?style=for-the-badge&logo=git&logoColor=f05032&labelColor=05050f)
+## ◈ 06 / Technology Stack
 
-</div>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,git,github,vscode&theme=dark" alt="Technology stack"/>
+</p>
 
-<br/>
+*Sesuaikan daftar teknologi dengan tools yang benar-benar digunakan dalam proyek.*
 
-<div align="center">
+## ◈ 07 / Project Navigation
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:0a0a1f,100:1e0b45&height=60&section=header&text=MISI%20YANG%20SEDANG%20BERJALAN&fontSize=24&fontColor=8fa8ff&fontAlignY=55&animation=twinkling" width="100%" alt="Misi"/>
+- **Repository:** [Tautan repository proyek](https://github.com/)
+- **Dokumentasi:** [Tambahkan tautan dokumen RPL]
+- **Desain / Prototype:** [Tambahkan tautan desain jika tersedia]
 
-[![Bumi](https://img.shields.io/badge/Spring_1-sedang_berjalan-1e0b45?style=for-the-badge&labelColor=05050f)](https://github.com/USERNAME/REPO1) ![Status](https://img.shields.io/badge/Spring_2-belum_dimulai-0b3d2e?style=for-the-badge&labelColor=05050f)
+## ◈ 08 / Mission Log
 
-[![Saturnus](https://img.shields.io/badge/Spring_3-Nama_Proyek_2-1e0b45?style=for-the-badge&labelColor=05050f)](https://github.com/USERNAME/REPO2) ![Status](https://img.shields.io/badge/Spring_4-Belum_dimulai-3d2e0b?style=for-the-badge&labelColor=05050f)
+- [ ] Analisis kebutuhan
+- [ ] Perancangan sistem
+- [ ] Implementasi antarmuka
+- [ ] Pengujian
+- [ ] Evaluasi dan dokumentasi
 
-[![Andromeda](https://img.shields.io/badge/Spring_5-belum_dimulai-1e0b45?style=for-the-badge&labelColor=05050f)](https://github.com/USERNAME/REPO3)
-<br/>
-
-![Energi](https://img.shields.io/badge/Proses_Berjalan-20%25-1e0b45?style=flat-square&labelColor=05050f)
-![Perisai](https://img.shields.io/badge/Proses_Loading-80%25-0b3d2e?style=flat-square&labelColor=05050f)
- 
-
-</div>
-
-<br/>
+---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:0a0a1f,100:1e0b45&height=60&section=header&text=LEVEL%20SELECT%20&fontSize=24&fontColor=8fa8ff&fontAlignY=55&animation=twinkling" width="100%" alt="Peta"/>
+**TIME IS A SYSTEM. MAKE EVERY SECOND COUNT.**
 
-![T1](https://img.shields.io/badge/01-Kebutuhan-0a1a3a?style=for-the-badge&labelColor=05050f)<br/>
-![T2](https://img.shields.io/badge/02-Rancangan-1e0b45?style=for-the-badge&labelColor=05050f)<br/>
-![T3](https://img.shields.io/badge/03-Codingan-0a1a3a?style=for-the-badge&labelColor=05050f)<br/>
-![T4](https://img.shields.io/badge/04-Testing-1e0b45?style=for-the-badge&labelColor=05050f)<br/>
-![T5](https://img.shields.io/badge/05-Rilis-0a1a3a?style=for-the-badge&labelColor=05050f)<br/>
-![T6](https://img.shields.io/badge/06-Perawatan-1e0b45?style=for-the-badge&labelColor=05050f)
-
-</div>
-
-
-
- 
-
-
- 
-
-</div>
-
-<br/>
- 
-
-</div>
-
-<div align="center"> 
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:0a0a1f,100:1e0b45&height=60&section=header&text=KIRIM%20SINYAL%20KE%20KAMI&fontSize=24&fontColor=8fa8ff&fontAlignY=55&animation=twinkling" width="100%" alt="Kontak"/>
-
-[![Email](https://img.shields.io/badge/Email-0a0a1f?style=for-the-badge&logo=gmail&logoColor=ea4335&labelColor=05050f)](mailto:emailkelompok5@example.com)
-[![Instagram](https://img.shields.io/badge/Instagram-0a0a1f?style=for-the-badge&logo=instagram&logoColor=e4405f&labelColor=05050f)](https://instagram.com/USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0a1f?style=for-the-badge&logo=linkedin&logoColor=0a66c2&labelColor=05050f)](https://linkedin.com/in/USERNAME)
-[![Discord](https://img.shields.io/badge/Discord-0a0a1f?style=for-the-badge&logo=discord&logoColor=5865f2&labelColor=05050f)](https://discord.gg/INVITE)
-
-<br/>
-
-![Pengunjung](https://komarev.com/ghpvc/?username=USERNAME&label=Sinyal+Masuk&color=1e0b45&style=for-the-badge)
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3500&pause=2000&color=8FA8FF&background=05050FFF&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=90&lines=%22Kalo+Gagal+Hari+ini+percayalah,+Masih+ada+hari+esok+utk+gagal.%22" alt="Quote"/>
-
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,45:0a0a1f,100:1e0b45&height=110&section=footer&animation=twinkling" width="100%" alt="footer"/>
+<sub>CHRONOLAB · Kelompok [Nomor Kelompok] · RPL</sub>
 
 </div>
