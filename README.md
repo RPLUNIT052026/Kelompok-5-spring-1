@@ -1,115 +1,117 @@
 <div align="center">
 
-<img src="assets/chronolab-banner.gif" width="100%" alt="ChronoLab animated banner" />
+<img src="nexus-time/assets/banner.svg" alt="NEXUS Time - Rekayasa Perangkat Lunak" width="100%">
 
-# CHRONOLAB
-### Kelompok [Nomor Kelompok] · Rekayasa Perangkat Lunak
+<br>
 
-**Membangun pengalaman waktu yang lebih teratur melalui teknologi.**
+<img src="nexus-time/assets/watch.svg" alt="watch" width="200">
 
-[![Project](https://img.shields.io/badge/PROJECT-TOKO%20JAM-168aad?style=for-the-badge)](#tentang-proyek)
-[![Course](https://img.shields.io/badge/MATA%20KULIAH-RPL-264653?style=for-the-badge)](#identitas-tim)
-[![Status](https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-2a9d8f?style=for-the-badge)](#)
+<br>
+
+**⌚ _"Software yang hebat lahir dari tim yang saling percaya."_**
+
 
 </div>
 
----
-
-## ◈ 01 / Tentang Kami
-
-Kami adalah tim pengembang yang berkolaborasi dalam mata kuliah **Rekayasa Perangkat Lunak**. Melalui proyek **Toko Jam**, kami merancang pengalaman katalog dan pembelian jam yang informatif, mudah digunakan, dan tertata.
-
-<img src="assets/time-mark.gif" width="110" align="right" alt="Animated clock mark" />
-
-> **Our principle:** Good design respects every second.
-
-## ◈ 02 / Identitas Tim
-
-| Identitas | Keterangan |
-|:--|:--|
-| Nama Kelompok | [Nama Kelompok] |
-| Nama Proyek | Toko Jam |
-| Mata Kuliah | Rekayasa Perangkat Lunak |
-| Dosen Pengampu | [Nama Dosen] |
-| Institusi | [Nama Kampus] |
-
-## ◈ 03 / The Crew
-
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <img src="https://github.com/USERNAME1.png?size=120" width="92" alt="Avatar anggota 1"/><br/>
-      <b>Nama Anggota 1</b><br/>
-      <sub>Project Lead</sub><br/>
-      <a href="https://github.com/USERNAME1">@USERNAME1</a>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://github.com/USERNAME2.png?size=120" width="92" alt="Avatar anggota 2"/><br/>
-      <b>Nama Anggota 2</b><br/>
-      <sub>UI / Frontend</sub><br/>
-      <a href="https://github.com/USERNAME2">@USERNAME2</a>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://github.com/USERNAME3.png?size=120" width="92" alt="Avatar anggota 3"/><br/>
-      <b>Nama Anggota 3</b><br/>
-      <sub>Backend / Logic</sub><br/>
-      <a href="https://github.com/USERNAME3">@USERNAME3</a>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://github.com/USERNAME4.png?size=120" width="92" alt="Avatar anggota 4"/><br/>
-      <b>Nama Anggota 4</b><br/>
-      <sub>Documentation / QA</sub><br/>
-      <a href="https://github.com/USERNAME4">@USERNAME4</a>
-    </td>
-  </tr>
-</table>
-
-> Ganti nama, peran, dan `USERNAME` dengan data anggota sebenarnya. Avatar akan mengikuti foto profil GitHub masing-masing.
-
-## ◈ 04 / Project Brief
-
-### Toko Jam
-
-Toko Jam merupakan proyek aplikasi web yang berfokus pada penyajian informasi produk jam. Pengguna dapat menjelajahi katalog, melihat detail produk, dan memperoleh informasi yang dibutuhkan sebelum melakukan pembelian.
-
-## ◈ 05 / Core Features
-
-| Modul | Deskripsi |
-|:--|:--|
-| Product Catalog | Menampilkan daftar jam yang tersedia |
-| Product Detail | Menyajikan informasi dan detail setiap produk |
-| Search & Filter | Membantu pengguna menemukan jam |
-| Shopping Flow | Alur keranjang dan pemesanan *(sesuaikan dengan implementasi)* |
-| Admin Management | Pengelolaan produk *(jika diterapkan)* |
-
-## ◈ 06 / Technology Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,git,github,vscode&theme=dark" alt="Technology stack"/>
-</p>
-
-*Sesuaikan daftar teknologi dengan tools yang benar-benar digunakan dalam proyek.*
-
-## ◈ 07 / Project Navigation
-
-- **Repository:** [Tautan repository proyek](https://github.com/)
-- **Dokumentasi:** [Tambahkan tautan dokumen RPL]
-- **Desain / Prototype:** [Tambahkan tautan desain jika tersedia]
-
-## ◈ 08 / Mission Log
-
-- [ ] Analisis kebutuhan
-- [ ] Perancangan sistem
-- [ ] Implementasi antarmuka
-- [ ] Pengujian
-- [ ] Evaluasi dan dokumentasi
-
----
+<!-- Ganti nama, GitHub, NIM, dan peran di tools/generate_roster.py lalu jalankan: python tools/generate_roster.py -->
+<div align="center">
+<img src="nexus-time/assets/divider.svg" width="90%">
+<br>
+<img src="nexus-time/assets/title-team.svg" alt="UNIT ROSTER" width="480">
+<br><br>
+</div>
 
 <div align="center">
 
-**TIME IS A SYSTEM. MAKE EVERY SECOND COUNT.**
+<img src="nexus-time/assets/roster.svg" alt="Unit Roster" width="100%">
 
-<sub>CHRONOLAB · Kelompok [Nomor Kelompok] · RPL</sub>
+<sub>Mata Kuliah: Rekayasa Perangkat Lunak · Dosen: [Nama Dosen] · Kelas: [Kelas / Prodi]</sub>
 
+</div>
+
+<div align="center">
+<img src="nexus-time/assets/divider.svg" width="90%">
+<br>
+<img src="nexus-time/assets/title-values.svg" alt="CORE VALUES" width="480">
+<br><br>
+</div>
+
+<div align="center">
+<img src="nexus-time/assets/values.svg" alt="Core Values" width="100%">
+</div>
+
+<div align="center">
+<img src="nexus-time/assets/divider.svg" width="90%">
+<br>
+<img src="nexus-time/assets/title-pipe.svg" alt="SDLC PIPELINE" width="480">
+<br><br>
+</div>
+
+<div align="center">
+
+Setiap proyek melewati enam level siklus hidup pengembangan perangkat lunak (SDLC).
+
+<img src="nexus-time/assets/pipeline.svg" alt="SDLC gear train" width="100%">
+</div>
+
+<div align="center">
+<img src="nexus-time/assets/divider.svg" width="90%">
+<br>
+<img src="nexus-time/assets/title-sync.svg" alt="TEAM SYNC" width="480">
+<br><br>
+</div>
+
+<div align="center">
+
+Empat jalur kerja, satu garis finish: rilis versi 1.0.
+
+<img src="nexus-time/assets/teamsync.svg" alt="Chronograph timeline" width="100%">
+</div>
+
+<div align="center">
+<img src="nexus-time/assets/divider.svg" width="90%">
+<br>
+<img src="nexus-time/assets/title-tool.svg" alt="TOOLKIT" width="480">
+<br><br>
+</div>
+
+<div align="center">
+<img src="nexus-time/assets/toolkit.svg" alt="Jewels toolkit" width="100%">
+</div>
+
+<div align="center">
+<img src="nexus-time/assets/divider.svg" width="90%">
+<br>
+<img src="nexus-time/assets/title-brief.svg" alt="MISSION BRIEF" width="480">
+<br><br>
+</div>
+
+<div align="center">
+
+**Kelompok [X]** terdiri dari empat anggota yang sedang menjalankan satu misi: menyelesaikan tugas Rekayasa Perangkat Lunak sebelum deadline.
+
+Kami belajar merancang, membangun, dan mengelola perangkat lunak secara terstruktur. Modal kami sederhana: kerja sama tim, koneksi internet, dan kalimat sakti "tenang, masih ada waktu."
+
+<a href="nexus-time/DOKUMENTASI.md"><img src="nexus-time/assets/button.svg" alt="Spesifikasi Proyek NEXUS Time" width="604"></a>
+
+</div>
+
+<div align="center">
+<img src="nexus-time/assets/divider.svg" width="90%">
+<br>
+<img src="nexus-time/assets/title-quest.svg" alt="ACTIVE PROJECT" width="480">
+<br><br>
+</div>
+
+<div align="center">
+
+| Proyek | Deskripsi | Link |
+|---|---|---|
+| NEXUS Time | Toko jam tangan online dengan Digital Twin untuk tiap unit | [Mulai](nexus-time/DOKUMENTASI.md) |
+
+</div>
+
+<div align="center">
+<br>
+<img src="nexus-time/assets/closing.svg" alt="Building time, one commit at a time" width="100%">
 </div>
